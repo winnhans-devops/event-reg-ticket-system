@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment files
+.env
+.env.*
+
+# AWS credentials
+.aws/
+credentials
+
+# VS Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
